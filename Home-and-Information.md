@@ -13,3 +13,15 @@ Can be moved. Everything is called in the setup function
 
 **Text**
 Everything is called in the setup function. Text can be edited
+
+**Alert (Work In Progress)**
+Alert is in middle. The dismiss Button closes the Alert. The Alert can be opened xx times by using it in right system. The Ok Button makes the action which is called in the setup function. The Alert is a rect. There are used two classes: Alert [Main]; Alert [Button];
+You can use the Alert as warning or as updater:
+~~~
+You can use information:
+
+- Do you want to update the App?
+- Are you sure to delete this. No way back!
+- Are you sure you want to send this Abuse Report? It could be a ban for you!
+- ....
+~~~
